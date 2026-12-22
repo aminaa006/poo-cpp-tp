@@ -3,5 +3,8 @@ build/
 *.out
 carnet
 statistiques
-partieA
-partieC
+/tp05_memoire_pointeurs/partieA
+/tp05_memoire_pointeurs/partieC
+*.a
+*.so
+bulletin
