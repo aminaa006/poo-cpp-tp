@@ -8,3 +8,5 @@ statistiques
 *.a
 *.so
 bulletin
+/tp07_carte_campus/carte
+/tp07_carte_campus/verif
